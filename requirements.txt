@@ -1,0 +1,7 @@
+flask>=3.0.0
+flask-sqlalchemy>=3.1.0
+werkzeug>=3.0.0
+pillow>=10.0.0
+numpy>=1.24.0
+# tensorflow>=2.13.0   # Uncomment to enable live AI model
+# scikit-learn>=1.3.0  # Uncomment for training metrics
