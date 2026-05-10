@@ -1,4 +1,4 @@
-# 🌿 LeafSense Pro — Plant Disease Detection Platform
+#  LeafSense Pro — Plant Disease Detection Platform
 
 LeafSense Pro is a web-based plant disease detection app that uses a TensorFlow deep learning model to identify diseases across **38 plant-disease classes** from the PlantVillage dataset. Just upload a photo of a leaf and get an instant diagnosis — complete with treatment advice, prevention tips, and economic impact estimates.
 
@@ -6,7 +6,7 @@ Whether you're a farmer trying to catch a blight early or a developer exploring 
 
 ---
 
-## ✨ What It Does
+##  What It Does
 
 - **Snap & diagnose** — Upload a JPG, PNG, or WEBP image of a plant leaf and get a prediction in seconds
 - **38-class coverage** — Supports 14 plant species including Tomato, Potato, Corn, Grape, Apple, Strawberry, Peach, and more
@@ -18,7 +18,7 @@ Whether you're a farmer trying to catch a blight early or a developer exploring 
 
 ---
 
-## 🌱 Supported Plants & Diseases
+##  Supported Plants & Diseases
 
 | Plant | Conditions Covered |
 |---|---|
@@ -38,7 +38,7 @@ Whether you're a farmer trying to catch a blight early or a developer exploring 
 
 ---
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 - **Backend** — Python 3, Flask, SQLAlchemy (SQLite)
 - **AI / ML** — TensorFlow / Keras (MobileNetV2-compatible), NumPy, Pillow
@@ -48,7 +48,7 @@ Whether you're a farmer trying to catch a blight early or a developer exploring 
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the repo
 
@@ -99,7 +99,7 @@ Visit `http://127.0.0.1:5000` — you're good to go.
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 leafsense-pro/
@@ -156,7 +156,7 @@ curl -X POST http://127.0.0.1:5000/api/predict \
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 All key settings live in `app.py` under the Flask config block. The most important ones:
 
@@ -170,7 +170,7 @@ All key settings live in `app.py` under the Flask config block. The most importa
 
 ---
 
-## 🧠 How the Prediction Works
+## How the Prediction Works
 
 1. **Image upload** — The image is validated, renamed with a UUID, and saved to the uploads folder
 2. **Preprocessing** — PIL resizes the image to 224×224 and converts it to a float32 NumPy array compatible with MobileNetV2
@@ -181,13 +181,13 @@ All key settings live in `app.py` under the Flask config block. The most importa
 
 ---
 
-## 🔐 Authentication
+##  Authentication
 
 The app uses Flask sessions with HMAC-SHA256 password hashing. It's intentionally lightweight for a portfolio/demo project. For production use, consider switching to `bcrypt` or `argon2` and adding CSRF protection.
 
 ---
 
-## 📸 Running Without a Trained Model
+##  Running Without a Trained Model
 
 The app is fully functional without `plant_model.h5`. In demo mode:
 
@@ -199,19 +199,15 @@ This makes it easy to demo the UI and API flow before you have a trained model r
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Pull requests are welcome! If you'd like to improve the heuristic fallback, add new disease classes, or extend the frontend, feel free to open an issue first so we can discuss the direction.
 
 ---
 
-## 📄 License
-
-MIT — do what you want, just don't blame me if your tomatoes still get blight.
-
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - [PlantVillage Dataset](https://github.com/spMohanty/PlantVillage-Dataset) — the foundation for the 38-class taxonomy
 - TensorFlow / Keras team for MobileNetV2
