@@ -6,7 +6,7 @@ Whether you're a farmer trying to catch a blight early or a developer exploring 
 
 ---
 
-##  What It Does
+##  What It Actually Does
 
 - **Snap & diagnose** — Upload a JPG, PNG, or WEBP image of a plant leaf and get a prediction in seconds
 - **38-class coverage** — Supports 14 plant species including Tomato, Potato, Corn, Grape, Apple, Strawberry, Peach, and more
